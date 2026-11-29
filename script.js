@@ -1,7 +1,8 @@
 const translations = {
     id: {
         title: "Flutter Delux | Tingkatkan Kemampuan Flutter Anda",
-        navFsda: "Dokumentasi FSDA",
+        navMockApi: "Mock API",
+        navFsda: "Arsitektur",
         navYoutube: "YouTube",
         navGithub: "GitHub",
         heroBadge: "🚀 Developer Masa Depan",
@@ -26,7 +27,8 @@ const translations = {
     },
     en: {
         title: "Flutter Delux | Elevate Your Flutter Skills Beyond Coding",
-        navFsda: "FSDA Docs",
+        navMockApi: "Mock API",
+        navFsda: "Architecture",
         navYoutube: "YouTube",
         navGithub: "GitHub",
         heroBadge: "🚀 The Next-Gen Developer",
